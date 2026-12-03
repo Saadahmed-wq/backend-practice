@@ -1,0 +1,17 @@
+{
+  "name": "backend_practice",
+  "version": "1.0.0",
+  "description": "Starting backend",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js",
+    "dev" : "nodemon server.js"
+  },
+  "author": "Saad ahmed",
+  "type" : "module",
+  "license": "ISC",
+  "dependencies": {
+    "express.js": "^1.0.0"
+    
+  }
+}
